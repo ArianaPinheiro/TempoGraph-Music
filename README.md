@@ -1,9 +1,9 @@
 
-# TempoGraph Music 
+# Tempo Graph Music 
 
 ## Modelagem de Grafos para Análise Temporal e Atributos Sonoros da Música Brasileira e Internacional
 
-O **TempoGraph Music** é um projeto de modelagem e análise de dados utilizando bancos de dados de grafos com **Neo4j Aura**.
+O **Tempo Graph Music** é um projeto de modelagem e análise de dados utilizando bancos de dados de grafos com **Neo4j Aura**.
 
 A proposta é explorar a evolução musical por meio da conexão entre períodos históricos, gêneros musicais, artistas e características sonoras das faixas.
 
@@ -67,7 +67,7 @@ RETURN
 ORDER BY EnergiaMedia DESC;
 ```
 
-## 📌 Considerações sobre o Projeto
+## Considerações sobre o Projeto
 
 O TempoGraph Music é um estudo prático sobre modelagem de dados em grafos, relacionamentos entre entidades e análise de atributos musicais.
 
