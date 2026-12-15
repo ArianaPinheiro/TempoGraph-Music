@@ -9,7 +9,7 @@ Criado manualmente via Cypher com 4 entidades:
 - **Genre:** Estilo musical
 - **Year:** Ano de lançamento
 
-![Visualização](images/Modelagem%20de%20Grafos%20(1).png)
+![Visualização](images/grafo-visualizacao(1).png)
 
 ## Consultas Exemplo
 ```cypher
